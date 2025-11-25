@@ -1,6 +1,6 @@
 # Customer Segmentation Dashboard
 
-## What This Is
+## What This Is    
 My Streamlit app for customer segmentation using clustering algorithms. I built this to make customer analytics more accessible - just upload your data and get instant insights.
 
 ## What It Does
